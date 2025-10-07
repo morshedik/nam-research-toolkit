@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "NAM Research Toolkit"
+abstract: "A comprehensive Python toolkit for analyzing New Approach Methodologies (NAM) adoption in biomedical research literature. Provides automated literature search, PDF collection, statistical analysis, and visualization generation for systematic reviews."
+authors:
+  - family-names: "NAM Research Team"
+    email: research@example.com
+version: 1.0.0
+date-released: 2024-10-07
+repository-code: "https://github.com/yourusername/nam-research-toolkit"
+url: "https://github.com/yourusername/nam-research-toolkit"
+license: MIT
+keywords:
+  - NAM
+  - new approach methodologies
+  - systematic review
+  - literature analysis
+  - biomedical research
+  - organoid
+  - organ-on-chip
+  - 3D cell culture
+  - animal models
+  - pubmed
+  - research automation
+references:
+  - type: article
+    title: "Quantifying the Implementation Gap Between Animal Models and New Approach Methodologies in Drug Development"
+    authors:
+      - family-names: "NAM Research Team"
+    year: 2024
+    notes: "Research conducted using this toolkit"
