@@ -132,7 +132,7 @@ If you use these examples in your research, please cite:
 ```bibtex
 @article{nam_implementation_gap,
   title={Quantifying the Implementation Gap Between Animal Models and New Approach Methodologies in Drug Development},
-  author={NAM Research Team},
+  author={Kourosh Morshedy},
   year={2024},
   note={Analysis conducted using NAM Research Toolkit}
 }

@@ -2,6 +2,7 @@
 PDF download and management for research papers.
 """
 
+import re
 import time
 import requests
 from pathlib import Path
@@ -14,18 +15,23 @@ from tqdm import tqdm
 class PDFManager:
     """Manages PDF download and organization for research papers."""
 
-    def __init__(self, output_dir: Path):
+    def __init__(self, output_dir: Path, email: str):
         """
         Initialize PDF manager.
 
         Args:
             output_dir: Directory to store downloaded PDFs
+            email: Real contact email required by the Unpaywall API
         """
+        if not email or email.endswith("@example.com"):
+            raise ValueError("A real contact email is required for PDF discovery.")
+
         self.output_dir = Path(output_dir)
+        self.email = email
         self.output_dir.mkdir(parents=True, exist_ok=True)
         self.session = requests.Session()
         self.session.headers.update({
-            "User-Agent": "Mozilla/5.0 (compatible; NAMResearchBot/1.0)"
+            "User-Agent": f"NAMResearchToolkit/1.0 (mailto:{email})"
         })
 
     def download_papers(
@@ -128,14 +134,15 @@ class PDFManager:
         output_path: Path
     ) -> bool:
         """Try downloading via DOI using Unpaywall."""
-        doi = paper_info.get("DOI", "")
-        if not doi or "doi" not in doi.lower():
+        doi = str(paper_info.get("DOI", "")).strip()
+        doi = re.sub(r"\s*\[doi\]\s*$", "", doi, flags=re.IGNORECASE)
+        doi = re.sub(r"^https?://(?:dx\.)?doi\.org/", "", doi, flags=re.IGNORECASE)
+        if not doi.startswith("10."):
             return False
 
         try:
             # Unpaywall API
-            email = "research@example.com"
-            api_url = f"https://api.unpaywall.org/v2/{quote(doi)}?email={email}"
+            api_url = f"https://api.unpaywall.org/v2/{quote(doi)}?email={quote(self.email)}"
             response = self.session.get(api_url, timeout=30)
 
             if response.status_code == 200:

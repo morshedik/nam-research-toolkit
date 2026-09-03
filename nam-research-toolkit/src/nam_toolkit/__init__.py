@@ -14,7 +14,7 @@ This package provides tools for:
 """
 
 __version__ = "1.0.0"
-__author__ = "NAM Research Team"
+__author__ = "Kourosh Morshedy"
 __license__ = "MIT"
 
 from .core.search import PubMedSearchEngine
