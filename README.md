@@ -67,9 +67,9 @@ If you use this toolkit in your research, please cite:
 ```bibtex
 @software{nam_research_toolkit,
   title = {NAM Research Toolkit: Quantifying Implementation Gaps in Drug Development},
-  author = {[Your Name]},
+  author = {Kourosh Morshedy},
   year = {2025},
-  url = {https://github.com/[username]/nam-research-toolkit}
+  url = {https://github.com/morshedik/nam-research-toolkit}
 }
 ```
 

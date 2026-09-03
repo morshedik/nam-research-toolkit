@@ -301,8 +301,8 @@ Releases are managed by maintainers:
 
 ## Questions?
 
-- Check existing [GitHub Issues](https://github.com/yourusername/nam-research-toolkit/issues)
-- Start a [Discussion](https://github.com/yourusername/nam-research-toolkit/discussions)
+- Check existing [GitHub Issues](https://github.com/morshedik/nam-research-toolkit/issues)
+- Start a [Discussion](https://github.com/morshedik/nam-research-toolkit/discussions)
 - Contact maintainers
 
 ## Recognition

@@ -141,7 +141,7 @@ If you use this research or toolkit, please cite:
 ```bibtex
 @article{nam_implementation_gap_2024,
   title={Quantifying the Implementation Gap Between Animal Models and New Approach Methodologies in Drug Development},
-  author={NAM Research Team},
+  author={Kourosh Morshedy},
   year={2024},
   journal={[To be published]},
   note={Analysis conducted using NAM Research Toolkit v1.0.0}
@@ -153,18 +153,18 @@ For the toolkit itself:
 ```bibtex
 @software{nam_research_toolkit,
   title={NAM Research Toolkit: Automated Analysis of New Approach Methodologies in Biomedical Literature},
-  author={NAM Research Team},
+  author={Kourosh Morshedy},
   year={2024},
   version={1.0.0},
-  url={https://github.com/yourusername/nam-research-toolkit}
+  url={https://github.com/morshedik/nam-research-toolkit}
 }
 ```
 
 ## Contact
 
 For questions about the research or methodology:
-- Open an issue: https://github.com/yourusername/nam-research-toolkit/issues
-- Email: research@example.com
+- Open an issue: https://github.com/morshedik/nam-research-toolkit/issues
+- Email: morshedik@users.noreply.github.com
 
 ## Supplementary Materials
 

@@ -10,10 +10,10 @@ readme = "README.md"
 requires-python = ">=3.8"
 license = {text = "MIT"}
 authors = [
-    {name = "NAM Research Team", email = "research@example.com"}
+    {name = "Kourosh Morshedy"}
 ]
 maintainers = [
-    {name = "NAM Research Team", email = "research@example.com"}
+    {name = "Kourosh Morshedy"}
 ]
 keywords = [
     "NAM",
@@ -83,11 +83,11 @@ all = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/yourusername/nam-research-toolkit"
+Homepage = "https://github.com/morshedik/nam-research-toolkit"
 Documentation = "https://nam-research-toolkit.readthedocs.io"
-Repository = "https://github.com/yourusername/nam-research-toolkit"
-"Bug Tracker" = "https://github.com/yourusername/nam-research-toolkit/issues"
-Changelog = "https://github.com/yourusername/nam-research-toolkit/blob/main/CHANGELOG.md"
+Repository = "https://github.com/morshedik/nam-research-toolkit"
+"Bug Tracker" = "https://github.com/morshedik/nam-research-toolkit/issues"
+Changelog = "https://github.com/morshedik/nam-research-toolkit/blob/main/CHANGELOG.md"
 
 [project.scripts]
 nam-toolkit = "nam_toolkit.cli:main"

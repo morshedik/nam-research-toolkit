@@ -21,7 +21,7 @@ class NAMPipeline:
         self,
         project_name: str = "NAM_Research",
         base_dir: Optional[Path] = None,
-        email: str = "your_email@example.com",
+        email: Optional[str] = None,
         api_key: Optional[str] = None
     ):
         """
@@ -30,9 +30,14 @@ class NAMPipeline:
         Args:
             project_name: Name of the research project
             base_dir: Base directory for outputs
-            email: Email for PubMed API
+            email: Real contact email required by NCBI and Unpaywall
             api_key: Optional NCBI API key
         """
+        if not email or email.endswith("@example.com"):
+            raise ValueError(
+                "A real contact email is required for NCBI and Unpaywall requests."
+            )
+
         self.project_name = project_name
         self.base_dir = Path(base_dir) if base_dir else Path.cwd()
         self.email = email
@@ -52,7 +57,10 @@ class NAMPipeline:
 
         # Initialize components
         self.search_engine = PubMedSearchEngine(email=email, api_key=api_key)
-        self.pdf_manager = PDFManager(self.project_dir / "02_PDF_Collection")
+        self.pdf_manager = PDFManager(
+            self.project_dir / "02_PDF_Collection",
+            email=email,
+        )
         self.stats_analyzer = StatisticalAnalyzer()
         self.plotter = ResearchPlotter(self.project_dir / "04_Visualizations")
 

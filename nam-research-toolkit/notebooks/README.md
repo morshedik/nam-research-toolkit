@@ -221,14 +221,14 @@ If you use these notebooks in your research:
 ```bibtex
 @software{nam_research_toolkit_notebooks,
   title={NAM Research Toolkit: Example Notebooks},
-  author={NAM Research Team},
+  author={Kourosh Morshedy},
   year={2024},
-  url={https://github.com/yourusername/nam-research-toolkit}
+  url={https://github.com/morshedik/nam-research-toolkit}
 }
 ```
 
 ## Support
 
-- **Issues**: https://github.com/yourusername/nam-research-toolkit/issues
-- **Discussions**: https://github.com/yourusername/nam-research-toolkit/discussions
-- **Email**: research@example.com
+- **Issues**: https://github.com/morshedik/nam-research-toolkit/issues
+- **Discussions**: https://github.com/morshedik/nam-research-toolkit/discussions
+- **Email**: morshedik@users.noreply.github.com

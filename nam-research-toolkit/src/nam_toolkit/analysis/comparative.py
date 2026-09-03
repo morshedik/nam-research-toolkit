@@ -4,7 +4,7 @@ Comparative analysis tools for NAM vs animal model research.
 
 import pandas as pd
 import numpy as np
-from typing import Dict, List, Tuple
+from typing import Dict, List, Optional, Tuple
 from .statistical import StatisticalAnalyzer
 
 

@@ -98,6 +98,6 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on:
 
 ## Questions or Issues?
 
-- 📋 [Open an issue](https://github.com/yourusername/nam-research-toolkit/issues)
-- 💬 [Start a discussion](https://github.com/yourusername/nam-research-toolkit/discussions)
-- 📧 Email: research@example.com
+- 📋 [Open an issue](https://github.com/morshedik/nam-research-toolkit/issues)
+- 💬 [Start a discussion](https://github.com/morshedik/nam-research-toolkit/discussions)
+- 📧 Email: morshedik@users.noreply.github.com

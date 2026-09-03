@@ -57,7 +57,7 @@ The **NAM Research Toolkit** is designed for researchers conducting systematic l
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/nam-research-toolkit.git
+git clone https://github.com/morshedik/nam-research-toolkit.git
 cd nam-research-toolkit
 
 # Create virtual environment
@@ -197,21 +197,18 @@ My_NAM_Study/
 ### Command-Line Interface
 
 ```bash
-# Run complete pipeline
-nam-toolkit run --config config.yaml --project my_study
-
-# Search only
-nam-toolkit search --query "organoid" --years "2020-2024" --output results.csv
-
-# Download PDFs from PMID list
-nam-toolkit download --pmids pmid_list.txt --output ./pdfs
-
-# Generate report
-nam-toolkit report --project my_study --output report.pdf
-
-# Run analysis
-nam-toolkit analyze --nam-data nam.csv --animal-data animal.csv
+# The validated CLI currently exposes literature search.
+export NCBI_EMAIL="researcher@institution.edu"
+nam-toolkit search \
+  --query "organoid OR organ-on-chip" \
+  --years "2020-2024" \
+  --max-results 200 \
+  --output ./nam_search_results
 ```
+
+PDF collection, comparative analysis, visualization, and report generation are
+currently Python API features. Additional CLI subcommands should not be documented as
+available until they have tests.
 
 ## 🔬 Research Applications
 
@@ -230,10 +227,10 @@ If you use this toolkit in your research, please cite:
 ```bibtex
 @software{nam_research_toolkit,
   title = {NAM Research Toolkit: Automated Analysis of New Approach Methodologies in Biomedical Literature},
-  author = {NAM Research Team},
+  author = {Kourosh Morshedy},
   year = {2024},
   version = {1.0.0},
-  url = {https://github.com/yourusername/nam-research-toolkit}
+  url = {https://github.com/morshedik/nam-research-toolkit}
 }
 ```
 
@@ -245,7 +242,7 @@ We welcome contributions! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for guid
 
 ```bash
 # Clone repository
-git clone https://github.com/yourusername/nam-research-toolkit.git
+git clone https://github.com/morshedik/nam-research-toolkit.git
 cd nam-research-toolkit
 
 # Install development dependencies
@@ -302,15 +299,15 @@ This project is licensed under the MIT License - see [LICENSE](LICENSE) file for
 
 ## 📧 Contact
 
-- **Issues**: [GitHub Issues](https://github.com/yourusername/nam-research-toolkit/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/yourusername/nam-research-toolkit/discussions)
-- **Email**: research@example.com
+- **Issues**: [GitHub Issues](https://github.com/morshedik/nam-research-toolkit/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/morshedik/nam-research-toolkit/discussions)
+- **Email**: morshedik@users.noreply.github.com
 
 ## 🔗 Links
 
 - **Documentation**: https://nam-research-toolkit.readthedocs.io
 - **PyPI**: https://pypi.org/project/nam-research-toolkit
-- **GitHub**: https://github.com/yourusername/nam-research-toolkit
+- **GitHub**: https://github.com/morshedik/nam-research-toolkit
 - **Paper**: [Link to published paper when available]
 
 ---
